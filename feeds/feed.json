@@ -1,29 +1,29 @@
 {
-  "feed_url" : "https://mbehan-tester1.github.io/patricks-website/feeds/feed.json",
   "version" : "https://jsonfeed.org/version/1.1",
+  "language" : "en-IE",
+  "home_page_url" : "https://mbehan-tester1.github.io/patricks-website",
+  "description" : "Your home on the internet.",
+  "feed_url" : "https://mbehan-tester1.github.io/patricks-website/feeds/feed.json",
+  "authors" : [
+    {
+      "name" : "Patrick ",
+      "url" : "https://mbehan-tester1.github.io/patricks-website"
+    }
+  ],
+  "title" : "Your site name",
   "items" : [
     {
       "content_html" : "<article>\n  <p>A couple of months ago, I saw my favourite animal otters <br>\n  ￼￼￼</p>\n</article>",
-      "id" : "https://mbehan-tester1.github.io/patricks-website/index.html?post=51df49ea-9611-4378-8fb7-597af0644c9b",
-      "url" : "https://mbehan-tester1.github.io/patricks-website/index.html?post=51df49ea-9611-4378-8fb7-597af0644c9b",
       "summary" : "A couple of months ago, I saw my favourite animal otters \n￼￼￼",
-      "date_published" : "2026-12-17T12:00:00Z",
+      "url" : "https://mbehan-tester1.github.io/patricks-website/index.html?post=51df49ea-9611-4378-8fb7-597af0644c9b",
       "authors" : [
         {
-          "url" : "https://mbehan-tester1.github.io/patricks-website",
-          "name" : "Patrick "
+          "name" : "Patrick ",
+          "url" : "https://mbehan-tester1.github.io/patricks-website"
         }
-      ]
+      ],
+      "date_published" : "2026-12-17T12:00:00Z",
+      "id" : "https://mbehan-tester1.github.io/patricks-website/index.html?post=51df49ea-9611-4378-8fb7-597af0644c9b"
     }
-  ],
-  "home_page_url" : "https://mbehan-tester1.github.io/patricks-website",
-  "description" : "Your home on the internet.",
-  "title" : "Your site name",
-  "authors" : [
-    {
-      "url" : "https://mbehan-tester1.github.io/patricks-website",
-      "name" : "Patrick "
-    }
-  ],
-  "language" : "en-IE"
+  ]
 }
