@@ -1,4 +1,23 @@
 {
+  "profile" : {
+    "bio" : "My favourite colour is green I love animals and my favourite animal is otters and my favourite food is corn casserole. It’s an American dish I have on Thanksgiving",
+    "links" : [
+      {
+        "label" : "RSS",
+        "url" : "feeds/rss.xml",
+        "emoji" : "🛰️"
+      },
+      {
+        "label" : "JSON Feed",
+        "url" : "feeds/feed.json",
+        "emoji" : "🛰️"
+      }
+    ],
+    "photoAlt" : "A child wearing a dark jacket stands in front of a metal railing with a green landscape and an orange sky behind them.",
+    "name" : "Patrick ",
+    "location" : "I’m in Ireland and I’m half American. I’m in the county Dublin in Ireland",
+    "handle" : "none yall business@apples"
+  },
   "labels" : {
     "icon" : "icon",
     "daysAgoOne" : "{count} day ago",
@@ -49,20 +68,6 @@
     "moreImagesOther" : "{count} more images",
     "rssTitle" : "{title} RSS"
   },
-  "features" : {
-    "openmoji" : true,
-    "postHandle" : true,
-    "filterByEmoji" : true,
-    "postEmoji" : true,
-    "postHoverRotation" : true,
-    "postHoverShadow" : true
-  },
-  "site" : {
-    "language" : "en-IE",
-    "title" : "Your site name",
-    "description" : "Your home on the internet.",
-    "url" : "https://mbehan-tester1.github.io/patricks-website/"
-  },
   "assets" : {
     "favicon32" : "assets/site/favicons/favicon-32.png",
     "appleTouchIcon" : "assets/site/favicons/apple-touch-icon.png",
@@ -71,24 +76,6 @@
     "favicon16" : "assets/site/favicons/favicon-16.png"
   },
   "theme" : {
-    "fontStylesheet" : "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800;900&display=swap",
-    "radii" : {
-      "linkPreview" : "16px",
-      "linkPreviewImage" : "12px",
-      "emoji" : "20px",
-      "card" : "24px",
-      "profilePhoto" : "26px",
-      "media" : "18px",
-      "control" : "999px"
-    },
-    "colorScheme" : "dark",
-    "fontFamily" : "\"Source Sans 3\", \"Source Sans Pro\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
-    "shadows" : {
-      "post" : "0 12px 0 rgba(0, 0, 0, 0.16), 0 26px 48px rgba(0, 0, 0, 0.18)",
-      "postHover" : "0 18px 0 rgba(0, 0, 0, 0.13), 0 34px 58px rgba(0, 0, 0, 0.28)",
-      "content" : "0 8px 18px rgba(0, 0, 0, 0.16)",
-      "surface" : "0 24px 60px rgba(0, 0, 0, 0.28)"
-    },
     "postBackgrounds" : [
       "#f8d66d",
       "#9ee6c9",
@@ -101,6 +88,15 @@
       "#ffef99",
       "#d7c7ff"
     ],
+    "radii" : {
+      "linkPreview" : "16px",
+      "linkPreviewImage" : "12px",
+      "emoji" : "20px",
+      "card" : "24px",
+      "profilePhoto" : "26px",
+      "media" : "18px",
+      "control" : "999px"
+    },
     "fontSizes" : {
       "profileHeading" : "clamp(2.2rem, 3.7vw, 3.2rem)",
       "profileBio" : "1.15rem",
@@ -108,47 +104,51 @@
       "postText" : "clamp(1.3rem, 2.6vw, 1.75rem)",
       "postBody" : "clamp(1.02rem, 1.7vw, 1.22rem)",
       "code" : "0.85rem",
-      "supportingText" : "1rem",
-      "postEmoji" : "3.15rem",
-      "postEmojiMobile" : "2.55rem",
       "defaultText" : "20px",
-      "defaultTextMobile" : "18px"
+      "defaultTextMobile" : "18px",
+      "postEmojiMobile" : "2.55rem",
+      "supportingText" : "1rem",
+      "postEmoji" : "3.15rem"
+    },
+    "fontFamily" : "\"Source Sans 3\", \"Source Sans Pro\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "colorScheme" : "dark",
+    "shadows" : {
+      "post" : "0 12px 0 rgba(0, 0, 0, 0.16), 0 26px 48px rgba(0, 0, 0, 0.18)",
+      "postHover" : "0 18px 0 rgba(0, 0, 0, 0.13), 0 34px 58px rgba(0, 0, 0, 0.28)",
+      "content" : "0 8px 18px rgba(0, 0, 0, 0.16)",
+      "surface" : "0 24px 60px rgba(0, 0, 0, 0.28)"
     },
     "colors" : {
-      "syntaxLiteral" : "#a5d6ff",
-      "syntaxKeyword" : "#ff7b72",
-      "postText" : "#17191b",
-      "controlHoverBackground" : "rgba(255, 255, 255, 0.12)",
-      "syntaxType" : "#79c0ff",
-      "inverseText" : "#f7f2e8",
-      "pageText" : "#f7f2e8",
-      "inverseBackground" : "#16181b",
-      "postSurfaceBackground" : "#ffffff",
-      "accent" : "#0061FE",
-      "syntaxComment" : "#8b949e",
       "syntaxMeta" : "#ffa657",
+      "surfaceBackground" : "#791A3D",
+      "pageText" : "#f7f2e8",
+      "syntaxType" : "#79c0ff",
+      "syntaxLiteral" : "#a5d6ff",
+      "postText" : "#17191b",
+      "inverseBackground" : "#B51A00",
+      "syntaxKeyword" : "#ff7b72",
+      "syntaxComment" : "#8b949e",
+      "postSurfaceBackground" : "#ffffff",
+      "controlHoverBackground" : "rgba(255, 255, 255, 0.12)",
+      "controlBackground" : "rgba(255, 255, 255, 0.055)",
       "pageBackground" : "#292a2b",
-      "surfaceBackground" : "#76BB40",
-      "controlBackground" : "rgba(255, 255, 255, 0.055)"
-    }
+      "inverseText" : "#f7f2e8",
+      "accent" : "#0061FE"
+    },
+    "fontStylesheet" : "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800;900&display=swap"
   },
-  "profile" : {
-    "handle" : "none yall business@apples",
-    "links" : [
-      {
-        "label" : "RSS",
-        "url" : "feeds/rss.xml",
-        "emoji" : "🛰️"
-      },
-      {
-        "label" : "JSON Feed",
-        "url" : "feeds/feed.json",
-        "emoji" : "🛰️"
-      }
-    ],
-    "photoAlt" : "A child wearing a dark jacket stands in front of a metal railing with a green landscape and an orange sky behind them.",
-    "name" : "Patrick ",
-    "location" : "I’m in Ireland and I’m half American. I’m in the county Dublin in Ireland",
-    "bio" : "My favourite colour is green I love animals and my favourite animal is otters and my favourite food is corn casserole. It’s an American dish I have on Thanksgiving"
+  "site" : {
+    "language" : "en-IE",
+    "title" : "Your site name",
+    "description" : "Your home on the internet.",
+    "url" : "https://mbehan-tester1.github.io/patricks-website/"
+  },
+  "features" : {
+    "openmoji" : true,
+    "postHandle" : true,
+    "filterByEmoji" : true,
+    "postEmoji" : true,
+    "postHoverRotation" : true,
+    "postHoverShadow" : true
   }
 }
