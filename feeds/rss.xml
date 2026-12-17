@@ -8,6 +8,17 @@
     <language>en-IE</language>
     <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://mbehan-tester1.github.io/patricks-website/feeds/rss.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <link>https://mbehan-tester1.github.io/patricks-website/index.html?post=51df49ea-9611-4378-8fb7-597af0644c9b</link>
+      <guid isPermaLink="true">https://mbehan-tester1.github.io/patricks-website/index.html?post=51df49ea-9611-4378-8fb7-597af0644c9b</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Patrick </dc:creator>
+      <description>A couple of months ago, I saw my favourite animal otters 
+￼￼￼</description>
+      <content:encoded><![CDATA[<article>
+  <p>A couple of months ago, I saw my favourite animal otters <br>
+  ￼￼￼</p>
+</article>]]></content:encoded>
+    </item>
   </channel>
 </rss>
